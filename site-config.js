@@ -5,7 +5,7 @@
 window.CDC_CONFIG = {
   productUrl: "https://care-dont-carry-co.printify.me/product/31799018",
   storeUrl: "https://care-dont-carry-co.printify.me/",
-  instagram: "",
+  instagram: "https://www.instagram.com/caredontcarryco/",
   facebook: "",
-  tiktok: ""
+  tiktok: "https://www.tiktok.com/@caredontcarryco"
 };
