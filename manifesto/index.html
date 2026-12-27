@@ -15,6 +15,16 @@
   <script>document.documentElement.classList.add("js");</script>
   <script defer src="/assets/site-config.js"></script>
   <script defer src="/assets/main.js"></script>
+  <style>
+    .manifesto-hero { background: #121b38; }
+    .manifesto-hero img { object-position: center 30%; }
+    @media (max-width: 819px) { .manifesto-hero { min-height: 42rem; } }
+    @media (min-width: 820px) {
+      .manifesto-hero { min-height: 38rem; }
+      .manifesto-hero img { inset: 0 0 0 auto; width: 44%; object-position: center 40%; }
+      .manifesto-hero::after { background: linear-gradient(90deg, #121b38 56%, rgba(18, 27, 56, 0) 74%); }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -30,7 +40,7 @@
 
   <main id="main">
     <section class="manifesto-hero">
-      <img src="/big-bear-campaign.jpg" alt="Woman wearing a Care. Don't Carry. cap during a Big Bear weekend" width="1536" height="1024" fetchpriority="high">
+      <img src="/manifesto-ordinary-evening.jpg" alt="An ordinary evening at home with two dogs, wearing the You Are More Than Your W-2 cap" width="1152" height="1536" fetchpriority="high">
       <div class="container manifesto-hero__copy">
         <p class="eyebrow">The manifesto</p>
         <h1>Care about the work.<br>Put it down.<br>Go live.</h1>
