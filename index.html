@@ -589,6 +589,25 @@
       </div>
     </section>
 
+    <section class="section section-white" id="updates">
+      <div class="wrap newsletter">
+        <div class="newsletter-copy">
+          <p class="eyebrow">Shop updates</p>
+          <h2>Get the next reminder first.</h2>
+          <p>New caps and restocks. A few emails a year. Unsubscribe any time.</p>
+        </div>
+        <div>
+          <form class="signup" name="updates" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/?subscribed=true#updates">
+            <input type="hidden" name="form-name" value="updates">
+            <p hidden><label>Do not fill this out: <input name="bot-field"></label></p>
+            <input id="updates-email" name="email" type="email" autocomplete="email" placeholder="Your email" aria-label="Email address" required>
+            <button class="button button-dark" type="submit">Sign up</button>
+          </form>
+          <p class="eyebrow" data-subscribed hidden style="margin-top:18px">You are on the list. Thank you.</p>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer>
@@ -605,5 +624,11 @@
   </footer>
 
   <!-- Our Places is intentionally customer-led. Add only tagged or permissioned real photography. -->
+  <script>
+    if (new URLSearchParams(location.search).get("subscribed") === "true") {
+      var note = document.querySelector("[data-subscribed]");
+      if (note) note.hidden = false;
+    }
+  </script>
 </body>
 </html>
